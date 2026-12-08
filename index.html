@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌤️ Weather Dashboard</h1>
+            <p>Check real-time weather around the world</p>
+        </header>
+
+        <!-- City Search -->
+        <form id="form">
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city name..."
+                autocomplete="off"
+            >
+            <button type="submit" id="searchBtn">
+                Search
+            </button>
+        </form>
+
+        <!-- Status Message -->
+        <p id="status" role="status" aria-live="polite">
+            Search for a city to see its weather.
+        </p>
+
+        <!-- Current Weather -->
+        <section id="currentWeather" class="weather-card">
+            <h2>Current Weather</h2>
+            <div id="currentDetails"></div>
+        </section>
+
+        <!-- Five Day Forecast -->
+        <section class="forecast-section">
+            <h2>5-Day Forecast</h2>
+            <div id="forecast" class="forecast-container"></div>
+        </section>
+
+        <footer>
+            <p>Powered by Open-Meteo API</p>
+            <p>Live Weather Dashboard | InternCircle Project 04</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
